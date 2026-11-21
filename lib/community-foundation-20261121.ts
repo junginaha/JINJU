@@ -25,7 +25,19 @@ export const foundationPosts: EditorialPost[] = [
     "same": 0,
     "support": 0,
     "commentCount": 0
-  }
+  },
+{
+  "id": "jinju-editorial-20261122-recommendation",
+  "title": "좋아하는 책을 추천했는데, 별로였다는 답을 들으면요?",
+  "content": "좋아서 건넨 책이 상대에게는 맞지 않을 수 있어요. “조금 지루했어”라는 답을 들으면 책 이야기인데도 취향 전체를 평가받은 듯 머쓱해지기도 하죠. 추천할 때 책만 건넨 줄 알았는데, 좋아하는 마음도 같이 끼워 보냈나 봐요.\n\n그럴 때 “어느 부분에서 멈췄어?”라고 물어보면 대화가 이어질 수 있겠어요. 추천한 이유를 짧게 말해볼 수도 있고요. 다만 끝까지 읽게 만들거나 좋았다는 답을 받아내야 할 일은 아니겠죠.\n\n같은 책을 좋아하면 반갑고, 다르게 읽었어도 다음 책 이야기를 나눌 수 있는 사이. 여러분은 추천한 책에 솔직한 감상을 들으면 어떤 반응을 하고 싶나요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
+}
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
 export const foundationComments: (EditorialComment & { postId: string })[] = [
@@ -169,4 +181,75 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
     "displayName": "다정한 문장",
     "createdAt": "2026-11-21T13:54:04.749022Z"
   }
+,
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-1",
+  "body": "추천한 책을 안 좋아해도 솔직하게 말해주면 다음에 고를 때 참고할 수 있겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-2",
+  "body": "그 솔직함도 말투에 따라 다르겠죠. “이런 걸 왜 읽어?”는 책의 감상을 넘어 상대를 난처하게 만들 수 있어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-3",
+  "body": "“전개가 느려서 힘들었어”처럼 책의 어떤 점이 맞지 않았는지 말하면 취향 차이를 이해하기 쉽겠네요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-4",
+  "body": "반대로 추천하는 쪽도 “누구나 좋아해”보다 자기가 좋았던 점을 말하면 부담이 덜하겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-5",
+  "body": "누구나 좋아하는 책을 찾다가 아무에게도 책을 못 건넬 수 있겠네요. 추천에도 일단 말을 꺼내는 용기가 필요하죠.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-6",
+  "body": "추천 전에 요즘 어떤 책이 당기는지 물어보는 것도 좋겠어요. 같은 사람도 피곤한 날 읽고 싶은 책은 다를 테니까요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-7",
+  "body": "그렇지만 매번 취향 조사를 꼼꼼히 해야 한다면 선물 같은 추천이 업무가 될 것 같아요. 가볍게 건넬 여유도 남겨두면 좋겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-8",
+  "body": "“나한테는 좋았어. 네 생각도 궁금해” 정도면 어떨까요. 감상을 미리 정해주지 않고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-9",
+  "body": "읽을지 말지도 편하게 정할 수 있다면 좋겠네요. 추천받은 책이 독서 숙제로 바뀌면 다음 이야기를 피하게 될 수도 있어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+},
+{
+  "postId": "jinju-editorial-20261122-recommendation",
+  "id": "jinju-editorial-20261122-recommendation-conversation-10",
+  "body": "결국 좋은 추천은 같은 감상을 받아내는 일보다 다음 대화를 여는 일이겠네요. 별로였다는 답 뒤에도 다른 책을 물어볼 수 있도록요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-21T23:37:35.206848Z"
+}
 ];
