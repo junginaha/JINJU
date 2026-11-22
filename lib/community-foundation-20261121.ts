@@ -37,6 +37,18 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 0
+},
+{
+  "id": "jinju-editorial-20261123-rereading",
+  "title": "예전에 별로였던 책, 다시 읽고 좋아져도 괜찮겠죠?",
+  "content": "예전에 읽다가 덮은 책을 다시 펼쳤는데, 그때는 지나쳤던 문장이 눈에 들어올 수 있어요. 책은 같은 자리에 있었는데 읽는 쪽의 하루가 달라진 걸까요. 반대로 좋아했던 인물의 말이 이번에는 불편하게 들릴 수도 있고요.\n\n그럴 때 옛 감상을 틀린 답처럼 지울 필요는 없겠어요. “그때는 이 부분이 답답했는데, 지금은 조금 이해돼”라고 두 감상을 나란히 놓아보면 이야기가 생기니까요. 책에 준 별점보다 별점이 바뀐 이유가 더 길게 남을 때도 있겠죠.\n\n물론 다시 읽어도 여전히 안 맞는 책도 있을 거예요. 끝내 화해하지 못하는 문장까지 품어야 독서가 완성되는 건 아니니까요. 여러분에게는 시간이 지난 뒤 다르게 읽힌 책이 있나요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
 }
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
@@ -251,5 +263,76 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
   "body": "결국 좋은 추천은 같은 감상을 받아내는 일보다 다음 대화를 여는 일이겠네요. 별로였다는 답 뒤에도 다른 책을 물어볼 수 있도록요.",
   "displayName": "다정한 문장",
   "createdAt": "2026-11-21T23:37:35.206848Z"
+}
+,
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-1",
+  "body": "감상이 바뀌면 책보다 그 사이에 생긴 일이 먼저 떠오를 수도 있겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-2",
+  "body": "그렇지만 나이를 먹으면 모두 이해하게 된다고 말하고 싶지는 않아요. 다시 읽고 더 선명하게 싫어진 대목도 있을 테니까요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-3",
+  "body": "맞아요. 좋아지는 변화만 성장이라고 부르면 불편해진 이유를 말하기 어려워지겠네요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-4",
+  "body": "예전 감상을 남겨두면 비교하기 좋겠어요. 다만 오래된 메모의 단호한 말투를 읽을 용기가 먼저 필요할 수도 있죠.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-5",
+  "body": "그때의 독자가 지금의 독자에게 반박문을 보내놓은 셈이네요. 한 사람이 썼는데 토론은 가능하겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-6",
+  "body": "메모가 없어도 지금 기억하는 장면부터 이야기할 수 있겠죠. 정확한 문장은 책을 다시 펼쳐 확인하고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-7",
+  "body": "줄거리를 잘못 기억하고 있었다면 감상의 변화와 기억의 차이를 구분해볼 필요도 있겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-8",
+  "body": "같은 문장을 읽었는데 다르게 느꼈는지, 새로운 대목을 발견했는지를 나눠 말하면 더 구체적이겠네요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-9",
+  "body": "다시 읽을 책은 어떻게 고를까요. 예전에 좋았던 책도 궁금하지만 이유 없이 걸렸던 책이 먼저 생각날 것 같아요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
+},
+{
+  "postId": "jinju-editorial-20261123-rereading",
+  "id": "jinju-editorial-20261123-rereading-conversation-10",
+  "body": "꼭 결론을 바꾸려고 펼치지는 않아도 좋겠어요. 지금의 생각으로 한 번 더 읽어보고, 여전히 안 맞는다는 감상까지 편하게 남길 수 있도록요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-22T23:58:36.306885Z"
 }
 ];
