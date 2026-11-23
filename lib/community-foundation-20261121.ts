@@ -50,6 +50,18 @@ export const foundationPosts: EditorialPost[] = [
   "support": 0,
   "commentCount": 0
 }
+,{
+  "id": "jinju-editorial-20261124-quiet-turn",
+  "title": "말을 고르는 동안, 대화가 다음 이야기로 넘어가 버린다면요?",
+  "content": "여럿이 책 이야기를 나누다 보면 대답을 생각하는 사이 화제가 바뀔 수 있어요. 할 말이 없었던 건 아닌데, 막 문장이 완성됐을 때 다른 장이 펼쳐진 셈이죠. 끼어들자니 흐름을 끊는 것 같고, 기다리자니 그 문장은 끝내 혼자 읽게 됩니다.\n\n그럴 때 “아까 그 이야기로 잠깐 돌아가도 될까요?”라는 말이 편하게 받아들여지면 좋겠어요. 빨리 반응하는 말도, 조금 늦게 도착한 말도 대화 안에 놓일 수 있도록요. 그렇다고 조용한 사람에게 꼭 한마디씩 시키면 기다려준 마음이 발표 순서가 될 수도 있겠죠.\n\n“지금 생각 중이시면 조금 있다가 들어도 좋아요” 하고 자리를 남겨두는 방법은 어떨까요. 말하고 싶은 때와 그냥 듣고 싶은 때를 스스로 고를 수 있다면요. 여러분은 대화에 뒤늦게 들어가고 싶을 때 어떤 말로 시작하나요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
+}
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
 export const foundationComments: (EditorialComment & { postId: string })[] = [
@@ -334,5 +346,75 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
   "body": "꼭 결론을 바꾸려고 펼치지는 않아도 좋겠어요. 지금의 생각으로 한 번 더 읽어보고, 여전히 안 맞는다는 감상까지 편하게 남길 수 있도록요.",
   "displayName": "다정한 문장",
   "createdAt": "2026-11-22T23:58:36.306885Z"
+}
+,{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-1",
+  "body": "“아까 이야기로 돌아가도 될까요?”가 자연스럽게 통하면 한결 편하겠어요. 빠른 대화에 맞춰 생각까지 서두르지 않아도 되니까요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-2",
+  "body": "돌아간 다음에는 그 말을 끝까지 들어주는 게 중요할 것 같아요. 불러놓고 곧바로 다른 사람이 말을 받으면 다시 출발점이 되겠죠.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-3",
+  "body": "그런데 기다리는 시간이 길어지면 말하려던 사람도 부담스럽지 않을까요. 모두가 쳐다보는 침묵은 꽤 무겁겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-4",
+  "body": "그래서 지금 답하지 않아도 된다는 말이 같이 있으면 좋겠어요. 조금 뒤에 돌아와도 되고, 오늘은 듣기만 해도 되고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-5",
+  "body": "듣는 쪽에서도 대화에 참여하고 있다는 걸 인정해주면 좋겠네요. 조용하다는 이유만으로 재미없어 한다고 짐작하지 않고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-6",
+  "body": "맞아요. 다만 말할 틈이 없어서 조용한 건지, 듣고 싶어서 조용한 건지는 겉으로 구별하기 어렵겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-7",
+  "body": "그럴 때는 모두에게 “이 대목에서 더 할 말 있으세요?” 하고 한 번 열어둘 수 있겠네요. 특정 사람만 갑자기 지목하지 않고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-8",
+  "body": "질문을 던진 뒤 실제로 잠깐 기다려야겠어요. 질문한 사람이 바로 자기 답까지 하면 문은 열었는데 들어갈 틈이 없으니까요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-9",
+  "body": "반대로 말하고 싶은 쪽에서도 “아까 이야기 하나만 보태도 될까요?” 정도는 꺼내볼 만하겠어요. 늦었다는 사과부터 길게 하지 않아도요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261124-quiet-turn",
+  "id": "jinju-editorial-20261124-quiet-turn-conversation-10",
+  "body": "그 말을 들었을 때 반갑게 자리를 내주는 것까지가 한 묶음이겠네요. 말의 속도가 달라도 같이 이야기할 수 있는 자리로요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-23T23:10:29.805164Z"
 }
 ];
