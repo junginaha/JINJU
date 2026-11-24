@@ -61,6 +61,18 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 0
+},
+{
+  "id": "jinju-editorial-20261125-neighbor-note",
+  "title": "늦은 밤 이웃에게 쪽지를 쓴다면, 첫 줄에 뭐라고 적을까요?",
+  "content": "밤마다 같은 시간에 의자 끄는 소리가 들린다고 상상해 봐요. 첫날엔 대수롭지 않은데, 사흘째쯤엔 소리가 나기도 전에 귀가 먼저 기다립니다. 쪽지에 “밤마다 너무 시끄럽습니다”라고 쓰고 나면 속은 조금 시원해도, 받는 사람은 대체 어느 소리를 말하는지 모를 수 있겠죠.\n\n“최근 밤 열한 시쯤 바닥을 긁는 듯한 소리가 몇 번 들렸어요. 혹시 그 시간에 의자를 옮기신다면 조금만 살펴봐 주실 수 있을까요?” 이렇게 적으면 들은 소리와 바라는 일이 분명해져요. 소리가 어디서 왔는지 확실하지 않다면 집을 단정해 쪽지를 붙이기 전에 관리실에 전달 방법을 물어볼 수도 있고요.\n\n쪽지 한 장에 며칠 치 짜증을 다 담고 싶은 날도 있겠지만, 부탁이 무엇인지 읽히는 편이 다음 대화에는 도움이 되겠어요. 여러분은 불편한 일을 처음 꺼낼 때 첫 줄을 어떻게 쓰시나요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
 }
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
@@ -416,5 +428,75 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
   "body": "그 말을 들었을 때 반갑게 자리를 내주는 것까지가 한 묶음이겠네요. 말의 속도가 달라도 같이 이야기할 수 있는 자리로요.",
   "displayName": "다정한 문장",
   "createdAt": "2026-11-23T23:10:29.805164Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-1",
+  "body": "“언제 어떤 소리가 들렸는지”가 있으면 상대도 자기가 뭘 확인해 보면 될지 알겠어요. “항상”이라고 시작하면 기억부터 서로 다툴 것 같고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-2",
+  "body": "시간을 적는 데 동의해요. 다만 바로 윗집에서 난 소리라고 확신하는 문장은 빼고 싶어요. 들린 위치와 소리가 시작된 위치가 같다는 보장은 없으니까요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-3",
+  "body": "받는 입장에서는 가족 중 누가 그 시간에 움직였는지 모를 수도 있겠네요. “혹시 확인해 주실 수 있을까요”는 확인할 시간을 주는 말이라 좋습니다.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-4",
+  "body": "정중하게 쓰겠다고 몇 번을 미안하다고 하다 보면 정작 부탁이 마지막 줄에 숨어요. 인사 한 번, 설명 한 문장, 부탁 한 문장이면 읽기 좋겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-5",
+  "body": "그 정도로 짧으면 좋죠. 다만 “조용히 해주세요”는 범위가 넓어서, 가능하다면 밤 시간대에 의자를 바닥에서 들어 옮겨 달라는 식의 부탁이 낫겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-6",
+  "body": "그 부탁이 성립하려면 정말 의자 소리인지부터 살펴야겠네요. 확실하지 않다면 첫 쪽지는 소리를 확인하는 데까지만 써도 될 것 같아요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-7",
+  "body": "이름이나 전화번호를 공개된 복도에 남기는 건 부담스러울 수 있어요. 답이 필요하면 건물에 있는 중간 전달 창구를 먼저 알아볼래요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-8",
+  "body": "화를 참다가 새벽에 써둔 쪽지는 아침에 한 번 더 읽어볼 만하겠어요. 잠이 부족할 때는 마침표도 평소보다 세게 찍히더라고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-9",
+  "body": "아침에 읽어도 불편했던 일이 작아지는 건 아니죠. 다만 상대가 해결할 수 있는 말이 남았는지 보기에는 조금 나은 시간일 수 있겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
+},
+{
+  "postId": "jinju-editorial-20261125-neighbor-note",
+  "id": "jinju-editorial-20261125-neighbor-note-conversation-10",
+  "body": "첫 줄에는 “확인 부탁드릴 일이 있어요”라고 적고 싶어요. 다음 줄에서 들은 일을 말하면, 상대가 읽자마자 잘못부터 인정해야 하는 분위기를 피할 수 있겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-24T23:22:58.061590Z"
 }
 ];
