@@ -73,6 +73,18 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 0
+},
+{
+  "id": "jinju-editorial-20261126-last-piece",
+  "title": "접시에 하나 남은 만두, 어떻게 나누세요?",
+  "content": "셋이서 만두 두 판을 시켰는데 접시에 꼭 하나가 남는다고 해봐요. 조금 전까지 젓가락이 바빴던 사람들이 갑자기 물만 마십니다. 누구나 배가 부른 걸까요, 아니면 누군가 먼저 물어봐 주길 기다리는 걸까요?\n\n“먹을 사람?” 하면 다 같이 손사래를 칠 것 같아요. “나 반 먹고 싶은데 나머지 반 먹을래?”라면 한결 대답하기 쉽겠죠. 다만 군만두를 젓가락으로 가르다가 속이 전부 한쪽으로 이사 가는 문제는 남습니다.\n\n여러분 식탁에는 마지막 한 입을 기분 좋게 가져가는 말이나 습관이 있나요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-25T23:24:10.744122Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
 }
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
@@ -498,5 +510,15 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
   "body": "첫 줄에는 “확인 부탁드릴 일이 있어요”라고 적고 싶어요. 다음 줄에서 들은 일을 말하면, 상대가 읽자마자 잘못부터 인정해야 하는 분위기를 피할 수 있겠어요.",
   "displayName": "다정한 문장",
   "createdAt": "2026-11-24T23:22:58.061590Z"
-}
+},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-1", "body": "반으로 가르는 순간 만두피만 얻는 사람은 조금 서운하겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-2", "body": "그럼 자르는 사람이 나중에 고르면 어때요? 갑자기 젓가락이 정밀 기계가 될 것 같아요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-3", "body": "둘이 먹을 땐 좋은데 셋이면 다시 처음 문제로 돌아가네요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-4", "body": "셋 다 먹고 싶은지부터 물어보면 어떨까요. 정말 배부른 사람한테까지 한 입씩 배정하면 그것도 일이에요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-5", "body": "그럴 때 “다들 배불러?”보다 “나 이거 먹어도 돼?”가 답하기 편하겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-6", "body": "먹고 싶은 사람이 둘이면 한 명은 마지막 만두, 다른 한 명은 마지막 한 숟갈 남은 볶음밥. 메뉴가 둘일 때 쓸 수 있겠네요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-7", "body": "볶음밥까지 눈치를 보고 있었다니 오늘 식탁에 협상할 게 많군요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-8", "body": "식기 전에 먼저 말해 주는 사람도 고마워요. 바삭했던 군만두가 합의를 기다리는 동안 물만두가 될 판이에요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-9", "body": "다음에 또 같이 먹을 사이라면 “오늘은 네가, 다음엔 내가”도 좋겠어요. 다음 약속이 슬쩍 생기니까요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-10", "body": "그래도 다음번에 누가 먹었는지 장부까지 쓰지는 말기로 해요. 만두 한 알 덕에 또 만나면 그걸로 된 거죠.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"}
 ];
