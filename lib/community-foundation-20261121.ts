@@ -85,6 +85,18 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 0
+},
+{
+  "id": "jinju-editorial-20261127-book-dedication",
+  "title": "책을 선물할 때, 첫 장에 이름을 써도 될까요?",
+  "content": "책 한 권을 골라 포장하려는데 펜을 든 손이 멈춥니다. 첫 장에 이름과 날짜를 쓰면 서점에 수십 권 있던 책이 딱 한 사람 것이 돼요. 그런데 받는 사람이 깨끗한 첫 장을 유난히 좋아한다면요?\n\n쪽지를 책갈피처럼 끼워 주면 그 사람이 간직할 자리를 고를 수 있겠죠. 반대로 오래된 책을 펴다가 반가운 글씨를 발견하는 기쁨은 종이가 책에 붙어 있어야 오래 갈지도 모르고요. 선물 받은 책에 어떤 흔적이 남아 있으면 좋으세요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-26T23:05:04.834004Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
 }
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
@@ -520,5 +532,15 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
 {"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-7", "body": "볶음밥까지 눈치를 보고 있었다니 오늘 식탁에 협상할 게 많군요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
 {"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-8", "body": "식기 전에 먼저 말해 주는 사람도 고마워요. 바삭했던 군만두가 합의를 기다리는 동안 물만두가 될 판이에요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
 {"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-9", "body": "다음에 또 같이 먹을 사이라면 “오늘은 네가, 다음엔 내가”도 좋겠어요. 다음 약속이 슬쩍 생기니까요.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
-{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-10", "body": "그래도 다음번에 누가 먹었는지 장부까지 쓰지는 말기로 해요. 만두 한 알 덕에 또 만나면 그걸로 된 거죠.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"}
+{"postId": "jinju-editorial-20261126-last-piece", "id": "jinju-editorial-20261126-last-piece-conversation-10", "body": "그래도 다음번에 누가 먹었는지 장부까지 쓰지는 말기로 해요. 만두 한 알 덕에 또 만나면 그걸로 된 거죠.", "displayName": "다정한 문장", "createdAt": "2026-11-25T23:24:10.744122Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-1", "body": "날짜만 있어도 좋겠어요. 책은 그대로인데 그해 겨울의 나는 어떤 사람이었나 생각날 것 같아요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-2", "body": "날짜 옆에 날씨까지 적으면 갑자기 초등학교 일기장이 될까요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-3", "body": "그날 눈이 왔다면 한 줄 얻어 갈 만하지요. 특히 장갑을 벗고 글씨를 썼다면요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-4", "body": "선물하는 사람이 이 책을 집어 든 이유가 궁금해요. “이 장면 읽다가 네 생각이 났어” 정도면 충분하고요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-5", "body": "어느 장면인지는 비밀로 두면 어때요? 읽다가 여기인가 저기인가 짐작하는 재미도 있잖아요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-6", "body": "그렇게 되면 악당이 등장할 때 조금 긴장하겠는데요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-7", "body": "그러면 페이지 숫자만 쪽지 뒤에 작게 써 두죠. 다 읽고 뒤집어 보는 걸로.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-8", "body": "쪽지가 빠질까 걱정되면 봉투에 책 제목을 써 두는 방법도 있겠어요. 나중에 어느 책 짝인지 알 수 있게요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-9", "body": "반대로 마음껏 밑줄을 긋는 친구라면 첫 장을 내줘도 즐거워할 것 같아요. 받는 사람 책장을 한번 떠올리게 되네요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-10", "body": "같이 서점에 간 날이라면 그냥 물어볼래요. “여기다 써 줄까?” 그 자리에서 펜 건네는 순간까지 선물이 되겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"}
 ];
