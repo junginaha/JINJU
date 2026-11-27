@@ -97,6 +97,18 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 0
+},
+{
+  "id": "jinju-editorial-20261128-arrival-clock",
+  "title": "약속에 먼저 도착하면 “나 벌써 왔어”라고 알리세요?",
+  "content": "열한 시 약속인데 버스가 기막히게 잘 맞아 열 시 사십 분에 도착했다고 해봐요. 창가 자리도 잡았고 메뉴도 천천히 보면 됩니다. 그런데 “나 벌써 왔어”를 보내려니 정시에 오고 있는 친구가 갑자기 뛰기 시작할 것 같아요.\n\n자리 설명만 보내면 어떨까요. “안쪽 창가야. 열한 시에 봐!” 먼저 온 사람은 커피를 고르고, 오는 사람은 횡단보도 신호 하나를 편안히 기다릴 수 있게요. 먼저 도착했을 때 반가움만 전하는 자기만의 한마디가 있나요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-11-27T23:07:14.828170Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 0
 }
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
@@ -542,5 +554,15 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
 {"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-7", "body": "그러면 페이지 숫자만 쪽지 뒤에 작게 써 두죠. 다 읽고 뒤집어 보는 걸로.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
 {"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-8", "body": "쪽지가 빠질까 걱정되면 봉투에 책 제목을 써 두는 방법도 있겠어요. 나중에 어느 책 짝인지 알 수 있게요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
 {"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-9", "body": "반대로 마음껏 밑줄을 긋는 친구라면 첫 장을 내줘도 즐거워할 것 같아요. 받는 사람 책장을 한번 떠올리게 되네요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
-{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-10", "body": "같이 서점에 간 날이라면 그냥 물어볼래요. “여기다 써 줄까?” 그 자리에서 펜 건네는 순간까지 선물이 되겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"}
+{"postId": "jinju-editorial-20261127-book-dedication", "id": "jinju-editorial-20261127-book-dedication-conversation-10", "body": "같이 서점에 간 날이라면 그냥 물어볼래요. “여기다 써 줄까?” 그 자리에서 펜 건네는 순간까지 선물이 되겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-26T23:05:04.834004Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-1", "body": "저 문장에서 제일 마음 편한 말은 열한 시예요. 약속 시간이 그대로라는 뜻이잖아요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-2", "body": "저는 창가라는 단서도 좋아요. 들어가서 모르는 사람 얼굴을 세 번씩 확인할 일이 줄겠네요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-3", "body": "유리창이 사방이면 어떡하죠. 카페가 온통 창가인 경우도 있던데요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-4", "body": "그럼 빨간 가방을 탁자 위에 올려놓고 알려 줄래요. 잠깐이나마 가방이 제 몫을 합니다.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-5", "body": "도착했다고 알려야 하는 상황도 있어요. 가게가 아예 문을 닫았을 때요. 그때만은 바로 연락해 주세요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-6", "body": "맞아요. 기다릴 자리만 바뀌어도 상대가 두 번 걷게 되죠. 새 장소를 정하면 지도 주소 하나가 더 반가울 것 같아요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-7", "body": "그냥 일찍 와서 혼자 커피 마실 시간이 좋은 사람도 있겠죠. 그런 날은 아무 말 없이 메뉴판 보는 것도 괜찮아요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-8", "body": "다만 주문부터 해두면 뒤늦게 온 기분이 들 수 있으니 자기 잔만 시키면 좋겠어요. 취향도 그날따라 달라지고요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-9", "body": "“커피 고르는 중이야. 네 건 오면 같이 고르자.” 이건 재촉으로 안 들리네요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-10", "body": "마지막에 느낌표가 세 개면 또 뛰게 될지도요. 오늘은 하나면 충분하겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"}
 ];
