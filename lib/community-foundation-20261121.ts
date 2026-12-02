@@ -109,7 +109,8 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 0
-}
+},
+{"id": "jinju-editorial-20261203-last-dumpling", "title": "접시에 만두 하나가 남으면 누가 먼저 집으세요?", "content": "네 사람이 먹는 만두가 다섯 개면 첫 바퀴는 평화롭습니다. 문제는 한 개 남았을 때예요. 젓가락 네 벌이 갑자기 단무지 쪽으로 갑니다.\n\n“아무도 안 먹으면 내가 먹을게”라고 말하면 누군가는 양보받았다고 느끼고, 누군가는 이제야 접시를 치울 수 있어 반갑겠지요. 딱 반씩 먹고 싶은 두 사람도 있을 테고요. 여러분 식탁에서는 마지막 만두의 주인을 어떻게 정하나요?", "category": "질문", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z", "heard": 0, "same": 0, "support": 0, "commentCount": 0}
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
 export const foundationComments: (EditorialComment & { postId: string })[] = [
@@ -564,5 +565,15 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
 {"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-7", "body": "그냥 일찍 와서 혼자 커피 마실 시간이 좋은 사람도 있겠죠. 그런 날은 아무 말 없이 메뉴판 보는 것도 괜찮아요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
 {"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-8", "body": "다만 주문부터 해두면 뒤늦게 온 기분이 들 수 있으니 자기 잔만 시키면 좋겠어요. 취향도 그날따라 달라지고요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
 {"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-9", "body": "“커피 고르는 중이야. 네 건 오면 같이 고르자.” 이건 재촉으로 안 들리네요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
-{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-10", "body": "마지막에 느낌표가 세 개면 또 뛰게 될지도요. 오늘은 하나면 충분하겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"}
+{"postId": "jinju-editorial-20261128-arrival-clock", "id": "jinju-editorial-20261128-arrival-clock-conversation-10", "body": "마지막에 느낌표가 세 개면 또 뛰게 될지도요. 오늘은 하나면 충분하겠어요.", "displayName": "다정한 문장", "createdAt": "2026-11-27T23:07:14.828170Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-1", "body": "단무지는 이미 두 번 집었는데 아직 만두가 그대로라면 그냥 물어볼래요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-2", "body": "“먹을 사람?” 하면 다시 조용할걸요. “반 나눠 먹을 사람?”에는 손 들기 쉬워요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-3", "body": "반쪽이라면 저요. 다만 젓가락으로 자르면 속이 먼저 탈출할 것 같아요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-4", "body": "가위를 부탁하면 되죠. 그런데 네 명 다 반쪽을 원하면 다시 산수 시간이네요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-5", "body": "그때는 한 접시 더 시키기 전에 물어봐 주세요. 배부른 사람까지 두 번째 바퀴를 돌 필요는 없으니까요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-6", "body": "처음부터 다섯 개라고 말해 두는 건 어때요? 많이 먹고 싶은 사람이 먼저 두 개 가져가게요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-7", "body": "처음엔 하나만 먹고 싶었다가 첫 입에 마음이 바뀔 수도 있어요. 만두에게도 설득력이 있거든요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-8", "body": "그럼 마지막 한 개를 두고 맛있었다고 말하는 사람이 자연스럽게 가져가도 좋겠네요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-9", "body": "칭찬이 곧 신청이면 이제 맛있다는 말도 눈치 보이겠는데요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-10", "body": "그냥 “나 저거 먹고 싶은데 혹시 나눌 분?”이면 되겠어요. 반가운 대답이든 조용한 식탁이든 젓가락이 갈 곳은 정해지네요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"}
 ];
