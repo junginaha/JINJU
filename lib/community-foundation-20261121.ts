@@ -110,7 +110,19 @@ export const foundationPosts: EditorialPost[] = [
   "support": 0,
   "commentCount": 0
 },
-{"id": "jinju-editorial-20261203-last-dumpling", "title": "접시에 만두 하나가 남으면 누가 먼저 집으세요?", "content": "네 사람이 먹는 만두가 다섯 개면 첫 바퀴는 평화롭습니다. 문제는 한 개 남았을 때예요. 젓가락 네 벌이 갑자기 단무지 쪽으로 갑니다.\n\n“아무도 안 먹으면 내가 먹을게”라고 말하면 누군가는 양보받았다고 느끼고, 누군가는 이제야 접시를 치울 수 있어 반갑겠지요. 딱 반씩 먹고 싶은 두 사람도 있을 테고요. 여러분 식탁에서는 마지막 만두의 주인을 어떻게 정하나요?", "category": "질문", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z", "heard": 0, "same": 0, "support": 0, "commentCount": 0}
+{"id": "jinju-editorial-20261203-last-dumpling", "title": "접시에 만두 하나가 남으면 누가 먼저 집으세요?", "content": "네 사람이 먹는 만두가 다섯 개면 첫 바퀴는 평화롭습니다. 문제는 한 개 남았을 때예요. 젓가락 네 벌이 갑자기 단무지 쪽으로 갑니다.\n\n“아무도 안 먹으면 내가 먹을게”라고 말하면 누군가는 양보받았다고 느끼고, 누군가는 이제야 접시를 치울 수 있어 반갑겠지요. 딱 반씩 먹고 싶은 두 사람도 있을 테고요. 여러분 식탁에서는 마지막 만두의 주인을 어떻게 정하나요?", "category": "질문", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z", "heard": 0, "same": 0, "support": 0, "commentCount": 0},
+{
+  "id": "jinju-editorial-20261204-return-container",
+  "title": "빈 반찬통을 돌려줄 때, 무엇을 담으세요?",
+  "content": "반찬을 잘 먹고 통을 씻었습니다. 뚜껑까지 딱 닫았는데 일이 하나 남은 기분입니다. 빈손으로 돌려드려도 되나. 귤을 담자니 뚜껑이 안 닫히고, 작은 통을 하나 더 꺼내면 이 집과 저 집 사이에 새 정기 노선이 생깁니다.\n\n통을 빌려준 사람에게는 다음 반찬을 담을 그릇이 제때 돌아오는 게 가장 반가울 수도 있겠지요. 뭔가 더 건네고 싶다면 “멸치볶음에 든 땅콩까지 다 골라 먹었어요” 같은 말도 좋겠습니다. 여러분이 통 주인이라면, 돌려받을 때 어떤 인사가 제일 기분 좋을까요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-03T23:07:06.255955+00:00",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 10
+}
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
 export const foundationComments: (EditorialComment & { postId: string })[] = [
@@ -575,5 +587,15 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
 {"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-7", "body": "처음엔 하나만 먹고 싶었다가 첫 입에 마음이 바뀔 수도 있어요. 만두에게도 설득력이 있거든요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
 {"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-8", "body": "그럼 마지막 한 개를 두고 맛있었다고 말하는 사람이 자연스럽게 가져가도 좋겠네요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
 {"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-9", "body": "칭찬이 곧 신청이면 이제 맛있다는 말도 눈치 보이겠는데요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
-{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-10", "body": "그냥 “나 저거 먹고 싶은데 혹시 나눌 분?”이면 되겠어요. 반가운 대답이든 조용한 식탁이든 젓가락이 갈 곳은 정해지네요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"}
+{"postId": "jinju-editorial-20261203-last-dumpling", "id": "jinju-editorial-20261203-last-dumpling-conversation-10", "body": "그냥 “나 저거 먹고 싶은데 혹시 나눌 분?”이면 되겠어요. 반가운 대답이든 조용한 식탁이든 젓가락이 갈 곳은 정해지네요.", "displayName": "다정한 문장", "createdAt": "2026-12-02T23:46:07.236202Z"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-1", "body": "통 주인이라면 뚜껑이 제 짝인 것부터 반가울 듯해요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-2", "body": "아, 비슷한 파란 뚜껑 셋 중 하나를 고르는 시험이군요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-3", "body": "빌릴 때 바닥에 이름 붙인 테이프가 있으면 양쪽 다 편하겠어요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-4", "body": "이름표까지 붙이고 건네면 꼭 반납 기한이 있을 것 같기도 해요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-5", "body": "기한이 있으면 차라리 알려주면 좋죠. 주말에 김치 담글 통일 수도 있으니까요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-6", "body": "그럼 돌려줄 때 뭘 담느냐보다 언제 들를지가 먼저네요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-7", "body": "빈 통이어도 뚜껑을 열었을 때 물기가 없으면 정성이 느껴질 것 같아요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-8", "body": "귤은 그냥 손에 들고 가도 되겠네요. 뚜껑에게 너무 큰 책임을 맡겼어요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-9", "body": "저라면 맛있었다는 말 옆에 어떤 반찬이었는지도 붙여 듣고 싶어요. 다음에 뭘 담을지 알게요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-10", "body": "그다음 반찬까지 미리 예약한 셈인가요. 그렇다면 통은 클수록 좋겠습니다.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"}
 ];
