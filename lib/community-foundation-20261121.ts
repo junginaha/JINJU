@@ -122,6 +122,18 @@ export const foundationPosts: EditorialPost[] = [
   "same": 0,
   "support": 0,
   "commentCount": 10
+},
+{
+  "id": "jinju-editorial-20261205-group-photo",
+  "title": "단체사진을 찍을 때, 사진 찍는 사람의 자리는 어디일까요?",
+  "content": "식사를 마치고 누군가 휴대폰을 듭니다. 의자를 붙이고, 안경을 고쳐 쓰고, 하나 둘 셋. 사진 속에는 그날의 얼굴이 다 있는 것 같은데 딱 한 사람, 가장 부지런했던 사람이 없습니다.\n\n다시 찍자니 외투를 반쯤 입은 사람이 있고, 그냥 가자니 오늘도 같은 사람이 사진 밖에 남습니다. 찍히고 싶은지 먼저 묻고, 그렇다면 두 번째 사진에서는 자리를 바꿔 주면 어떨까요. 전원이 나온 사진 한 장 대신 서로가 서로를 찍어 준 두 장이 남겠지요. 여러분은 모임 끝에 누구에게 휴대폰을 건네고 싶으세요?",
+  "category": "질문",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 10
 }
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
@@ -597,5 +609,75 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
 {"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-7", "body": "빈 통이어도 뚜껑을 열었을 때 물기가 없으면 정성이 느껴질 것 같아요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
 {"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-8", "body": "귤은 그냥 손에 들고 가도 되겠네요. 뚜껑에게 너무 큰 책임을 맡겼어요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
 {"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-9", "body": "저라면 맛있었다는 말 옆에 어떤 반찬이었는지도 붙여 듣고 싶어요. 다음에 뭘 담을지 알게요.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
-{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-10", "body": "그다음 반찬까지 미리 예약한 셈인가요. 그렇다면 통은 클수록 좋겠습니다.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"}
+{"postId": "jinju-editorial-20261204-return-container", "id": "jinju-editorial-20261204-return-container-conversation-10", "body": "그다음 반찬까지 미리 예약한 셈인가요. 그렇다면 통은 클수록 좋겠습니다.", "displayName": "다정한 문장", "createdAt": "2026-12-03T23:07:06.255955+00:00"},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-1",
+  "body": "두 장을 나란히 놓으면 누가 찍었는지 빈자리부터 보이겠어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-2",
+  "body": "두 번째엔 다들 웃는 모양도 다를 듯해요. 첫 장 확인하다가 진짜 웃음이 나는 때가 있잖아요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-3",
+  "body": "첫 장에서 눈 감은 사람도 두 번째엔 기회가 생기네요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-4",
+  "body": "두 번 다 감으면요? 웃느라 그런 거면 그냥 그 사진 갖고 싶어요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-5",
+  "body": "그래도 단체방에 올리기 전에 한번 보여 주면 좋겠어요. 내가 갖고 싶은 사진과 남에게 보이고 싶은 사진은 다를 수도 있으니까요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-6",
+  "body": "그럼 보내는 건 내일 해도 되겠네요. 외투 입은 사람을 다시 앉히는 게 제일 어려워 보여요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-7",
+  "body": "외투 입은 채 찍는 건 어때요. 이제 헤어지기 싫어서 현관까지 따라 나온 느낌도 나고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-8",
+  "body": "현관이면 거울이 있을 수도 있네요. 사진사 얼굴이 어깨 너머로 살짝 들어오게요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-9",
+  "body": "굳이 나오고 싶지 않은 분이라면 그 자리도 비워 두고요. 찍는 걸 좋아하는 마음도 있겠죠.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+},
+{
+  "postId": "jinju-editorial-20261205-group-photo",
+  "id": "jinju-editorial-20261205-group-photo-conversation-10",
+  "body": "그날 찍어 준 분한테는 사진 달라는 말 앞에 한마디 붙이고 싶어요. 덕분에 오늘 얼굴들을 다시 본다고요.",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-04T23:40:58.382851+00:00"
+}
 ];
