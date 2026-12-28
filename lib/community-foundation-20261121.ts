@@ -172,6 +172,19 @@ export const foundationPosts: EditorialPost[] = [
   "support": 0,
   "commentCount": 1
 }
+,
+{
+  "id": "jinju-editorial-20261228-politics-deadline",
+  "title": "국회에도 마감이 있습니다. 그런데 누가 야근하나요?",
+  "content": "국회 회의록에는 말이 많고, 달력에는 날짜가 적습니다.\n\n조희대 대법원장 탄핵심판의 첫 변론준비기일이 29일로 예정돼 있습니다. 같은 날 국회에서는 올해 말 효력이 끝나는 청년고용촉진특별법 등 8개 일몰법안의 처리를 놓고 여야 대치가 이어질 가능성이 큽니다. 여당은 법안 처리를 추진하고, 야당은 탄핵소추에 반발해 무제한 토론 방침을 밝혀 왔습니다. 아직 결과는 정해지지 않았습니다.\n\n일몰이라는 말은 꽤 낭만적입니다. 바닷가에서 들으면 좋겠지만 국회에서 들으면 사정이 다릅니다. 해가 지는 게 아니라 제도의 효력이 끝날 수 있으니까요.\n\n사법부의 독립과 권력에 대한 견제는 가볍게 다룰 문제가 아닙니다. 소수의 목소리를 보장하는 무제한 토론도 민주주의의 중요한 장치입니다. 다만 어느 쪽의 주장도 국민의 생활에 미치는 영향을 설명할 책임에서 자유롭지는 않겠죠.\n\n정치인에게도 연말 정산이 있다면 좋겠습니다. 발언 시간 대신 해결한 문제를, 상대에게 이긴 횟수 대신 서로 다른 의견을 조율한 결과를 적는 방식으로요.\n\n2027년에는 여야가 서로를 설득하는 장면을 뉴스에서 좀 더 자주 보고 싶습니다. 물론 국민을 향해서도 설명을 잘해 주면 더없이 좋겠고요.\n\n여러분은 정치가 제대로 작동하고 있다는 것을 무엇으로 판단하시나요? 속 시원한 말, 원칙을 지키는 과정, 아니면 실제로 달라진 일상인가요?",
+  "category": "사회",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-28T08:09:47.471Z",
+  "heard": 0,
+  "same": 0,
+  "support": 0,
+  "commentCount": 1
+}
 ];
 export const foundationPostIds = new Set(foundationPosts.map(post => post.id));
 export const foundationComments: (EditorialComment & { postId: string })[] = [
@@ -738,5 +751,13 @@ export const foundationComments: (EditorialComment & { postId: string })[] = [
   "body": "고속철도의 빠른 속도만큼 역에서 집까지 가는 마지막 버스가 중요할 것 같아요. 41분 만에 도착하고 버스를 50분 기다리면 시간표가 농담을 하는 셈이니까요.",
   "displayName": "다정한 문장",
   "createdAt": "2026-12-27T21:45:26Z"
+}
+,
+{
+  "postId": "jinju-editorial-20261228-politics-deadline",
+  "id": "jinju-editorial-20261228-politics-deadline-editorial-note",
+  "body": "덧붙여, 타협이 언제나 좋은 결론을 보장하지는 않겠지요. 다만 합의하지 못한 이유와 그 비용을 시민에게 설명하는 일은 어느 쪽이든 할 수 있지 않을까요?",
+  "displayName": "다정한 문장",
+  "createdAt": "2026-12-28T08:09:47.471Z"
 }
 ];
