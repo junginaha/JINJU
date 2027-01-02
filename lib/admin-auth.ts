@@ -1,4 +1,5 @@
 import { db, databaseEnabled, ensureSchema, hash, token } from "./db";
+import { isQsapiensOwnerRequest } from "./qsapiens-owner";
 
 const PASSWORD_ITERATIONS = 210_000;
 export const ADMIN_SESSION_COOKIE = "__Host-jinju-admin";
@@ -86,6 +87,7 @@ export function clearAdminSessionCookie() {
 }
 
 export async function getAdminIdentity(request: Request): Promise<AdminIdentity | null> {
+  if (databaseEnabled() && await isQsapiensOwnerRequest(request)) return { id: "owner", role: "admin" };
   const sessionToken = cookieValue(request, ADMIN_SESSION_COOKIE);
   if (!sessionToken || !databaseEnabled()) return null;
   await ensureSchema();
