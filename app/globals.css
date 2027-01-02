@@ -187,7 +187,7 @@ input::placeholder, textarea::placeholder { color: #999; opacity: 1; }
 .feed-heading { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: 24px; margin-bottom: 26px; }
 .eyebrow { margin: 0; }
 .feed-heading > span, .composer-intro .eyebrow { color: #b3b3b3; font-size: 11px; letter-spacing: 0; }
-.feed-heading h1 { margin: 8px 0 0; color: #f2f2f2; font-size: 30px; line-height: 1.25; letter-spacing: -.045em; }
+.feed-heading h2 { margin: 8px 0 0; color: #f2f2f2; font-size: 30px; line-height: 1.25; letter-spacing: -.045em; }
 .feed-heading > span { padding-bottom: 5px; }
 .chat-search-shell { position: sticky; z-index: 10; top: 12px; margin-bottom: 28px; padding-top: 11px; }
 .chat-search { position: relative; display: flex; align-items: center; gap: 8px; margin: 0; padding: 9px 9px 8px 11px; background: #212121f5; border: 1px solid #3a3a3a; border-radius: 18px; box-shadow: 0 10px 32px #00000047; backdrop-filter: blur(12px); }

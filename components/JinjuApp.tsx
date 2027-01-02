@@ -982,7 +982,7 @@ export default function JinjuApp({ initialPosts = seedPosts, initialPostId = nul
             <div className="feed-shell">
               <TodaysPearl initialPearl={initialPearl} onPearl={setPearlId} />
               <header className="feed-heading">
-                <div><h1>새로운 의견</h1></div>
+                <div><h2>새로운 의견</h2></div>
                 <span>{feedTotal}개의 공개 의견</span>
               </header>
 
