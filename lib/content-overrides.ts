@@ -27,6 +27,7 @@ export const PUBLIC_POST_REWRITES = new Map<string, PublicPostRewrite>([
 
 export const PUBLIC_HIDDEN_POST_IDS = new Set<string>([
   "jinju-daily-20260830-squeaky-video-meeting-chair",
+  "1v4n531r033u3i672p23", // 2026-10-25 '테스트' 글 — 운영 기록은 그대로 두고 공개 화면에서만 숨김
 ]);
 
 export const PUBLIC_COMMENT_REWRITES = new Map<string, { from: string; to: string }>([
